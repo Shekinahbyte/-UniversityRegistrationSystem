@@ -1,130 +1,252 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F4F7FC">
+    android:background="#F2F8F8"
+    android:fillViewport="true">
 
-    ```
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="24dp">
+        android:padding="20dp">
 
-        <TextView
+        <!-- Header -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="UNIVERSITY REGISTRATION"
-            android:textSize="24sp"
-            android:textStyle="bold"
-            android:textColor="#173B68"
-            android:gravity="center"
-            android:layout_marginBottom="8dp"/>
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:background="@drawable/bg_teal_header">
 
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="First Year Student Registration"
-            android:textSize="16sp"
-            android:gravity="center"
-            android:textColor="#666666"
-            android:layout_marginBottom="24dp"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Full Names"/>
-
-        <EditText
-            android:id="@+id/etFullName"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Enter your full names"
-            android:inputType="textPersonName"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="ID Number"/>
-
-        <EditText
-            android:id="@+id/etID"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Enter ID number"
-            android:inputType="number"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Registration Number"/>
-
-        <EditText
-            android:id="@+id/etRegNo"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Enter registration number"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Gender"
-            android:layout_marginTop="12dp"/>
-
-        <RadioGroup
-            android:id="@+id/rgGender"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal">
-
-            <RadioButton
-                android:id="@+id/rbMale"
+            <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Male"/>
+                android:text="DEDAN KIMATHI UNIVERSITY OF TECHNOLOGY"
+                android:textColor="#D4EEEE"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"/>
 
-            <RadioButton
-                android:id="@+id/rbFemale"
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Welcome, Student!"
+                android:textColor="#FFFFFF"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:layout_marginTop="14dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Begin your journey with us. Complete your details below."
+                android:textColor="#E0F3F3"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+        <!-- Form Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_form_card"
+            android:elevation="3dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Student Registration"
+                android:textColor="#07545B"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Personal and academic information"
+                android:textColor="#718589"
+                android:textSize="13sp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Full Name -->
+            <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Female"/>
+                android:text="Full Names"
+                android:textColor="#253D40"
+                android:textStyle="bold"
+                android:textSize="14sp"/>
 
-        </RadioGroup>
+            <EditText
+                android:id="@+id/etFullName"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="7dp"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:hint="Enter your full names"
+                android:textColor="#253D40"
+                android:textColorHint="#91A2A5"
+                android:inputType="textPersonName"/>
 
+            <!-- ID Number -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="National ID Number"
+                android:textColor="#253D40"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginTop="18dp"/>
+
+            <EditText
+                android:id="@+id/etID"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="7dp"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:hint="Enter your ID number"
+                android:textColor="#253D40"
+                android:textColorHint="#91A2A5"
+                android:inputType="number"/>
+
+            <!-- Registration Number -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Registration Number"
+                android:textColor="#253D40"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginTop="18dp"/>
+
+            <EditText
+                android:id="@+id/etRegNo"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="7dp"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:hint="Enter registration number"
+                android:textColor="#253D40"
+                android:textColorHint="#91A2A5"
+                android:inputType="text"/>
+
+            <!-- Gender -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Gender"
+                android:textColor="#253D40"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginTop="20dp"/>
+
+            <RadioGroup
+                android:id="@+id/rgGender"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="5dp">
+
+                <RadioButton
+                    android:id="@+id/rbMale"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Male"
+                    android:textColor="#253D40"
+                    android:buttonTint="#087E83"
+                    android:layout_marginEnd="35dp"/>
+
+                <RadioButton
+                    android:id="@+id/rbFemale"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Female"
+                    android:textColor="#253D40"
+                    android:buttonTint="#087E83"/>
+
+            </RadioGroup>
+
+            <!-- Course -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Course"
+                android:textColor="#253D40"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginTop="15dp"/>
+
+            <Spinner
+                android:id="@+id/spCourse"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input"
+                android:padding="8dp"
+                android:layout_marginTop="7dp"/>
+
+            <!-- Department -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Department"
+                android:textColor="#253D40"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginTop="18dp"/>
+
+            <Spinner
+                android:id="@+id/spDepartment"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input"
+                android:padding="8dp"
+                android:layout_marginTop="7dp"/>
+
+            <!-- Continue -->
+            <Button
+                android:id="@+id/btnNext"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:text="CONTINUE"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:backgroundTint="#07545B"
+                android:layout_marginTop="28dp"/>
+
+            <!-- Clear -->
+            <Button
+                android:id="@+id/btnClear"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="CLEAR FORM"
+                android:textColor="#07545B"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:backgroundTint="#E1F1F1"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <!-- Footer -->
         <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Course"/>
-
-        <Spinner
-            android:id="@+id/spCourse"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Department"
-            android:layout_marginTop="12dp"/>
-
-        <Spinner
-            android:id="@+id/spDepartment"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
-
-        <Button
-            android:id="@+id/btnNext"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="NEXT"
-            android:layout_marginTop="24dp"/>
-
-        <Button
-            android:id="@+id/btnClear"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="CLEAR"/>
+            android:text="UNIVERSITY STUDENT REGISTRATION"
+            android:textColor="#82999B"
+            android:textSize="11sp"
+            android:gravity="center"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="15dp"/>
 
     </LinearLayout>
-    ```
 
 </ScrollView>

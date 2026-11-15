@@ -3,140 +3,234 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F4F7FC">
+    android:background="#F2F8F8"
+    android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="24dp">
+        android:padding="20dp">
 
-        <TextView
+        <!-- Header -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="LIBRARY REGISTRATION"
-            android:textSize="24sp"
-            android:textStyle="bold"
-            android:textColor="#173B68"
+            android:orientation="vertical"
             android:gravity="center"
-            android:layout_marginBottom="8dp"/>
+            android:padding="24dp"
+            android:background="@drawable/bg_teal_header"
+            android:layout_marginBottom="22dp">
 
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="UNIVERSITY LIBRARY"
+                android:textColor="#FFFFFF"
+                android:textSize="23sp"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Book Borrowing Request"
+                android:textColor="#D8EEEE"
+                android:textSize="15sp"
+                android:layout_marginTop="8dp"
+                android:gravity="center"/>
+
+        </LinearLayout>
+
+        <!-- Form Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_form_card">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Book Details"
+                android:textColor="#07545B"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="18dp"/>
+
+            <!-- Book ISBN -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Book ISBN"
+                android:textColor="#253D40"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginBottom="6dp"/>
+
+            <Spinner
+                android:id="@+id/spISBN"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input"
+                android:padding="8dp"/>
+
+            <!-- Author -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Author"
+                android:textColor="#253D40"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:id="@+id/tvAuthor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Select a book ISBN"
+                android:textSize="15sp"
+                android:textColor="#718589"
+                android:padding="14dp"
+                android:background="@drawable/bg_input"/>
+
+            <!-- Book Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Book Title"
+                android:textColor="#253D40"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Select a book ISBN"
+                android:textSize="15sp"
+                android:textColor="#718589"
+                android:padding="14dp"
+                android:background="@drawable/bg_input"/>
+
+            <!-- Borrowing Details -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Borrowing Details"
+                android:textColor="#07545B"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:layout_marginTop="26dp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Date Borrowed -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Date Borrowed"
+                android:textColor="#253D40"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginBottom="6dp"/>
+
+            <EditText
+                android:id="@+id/etDateBorrowed"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="Select borrowing date"
+                android:focusable="false"
+                android:clickable="true"
+                android:padding="12dp"
+                android:textSize="15sp"
+                android:textColor="#253D40"
+                android:background="@drawable/bg_input"/>
+
+            <!-- Return Date -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Date of Return"
+                android:textColor="#253D40"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="6dp"/>
+
+            <EditText
+                android:id="@+id/etReturnDate"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="Select return date"
+                android:focusable="false"
+                android:clickable="true"
+                android:padding="12dp"
+                android:textSize="15sp"
+                android:textColor="#253D40"
+                android:background="@drawable/bg_input"/>
+
+            <!-- Student ID -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Student ID Number"
+                android:textColor="#253D40"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="6dp"/>
+
+            <EditText
+                android:id="@+id/etStudentID"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="Enter your student ID"
+                android:inputType="number"
+                android:padding="12dp"
+                android:textSize="15sp"
+                android:textColor="#253D40"
+                android:background="@drawable/bg_input"/>
+
+            <!-- Buttons -->
+            <Button
+                android:id="@+id/btnLibraryNext"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:text="CONTINUE"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:backgroundTint="#07545B"
+                android:layout_marginTop="26dp"/>
+
+            <Button
+                android:id="@+id/btnLibraryClear"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:text="CLEAR FORM"
+                android:textColor="#07545B"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:backgroundTint="#E1F1F1"
+                android:layout_marginTop="10dp"/>
+
+        </LinearLayout>
+
+        <!-- Footer -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="University Library Book Request"
-            android:textSize="16sp"
-            android:textColor="#666666"
+            android:text="UNIVERSITY STUDENT PORTAL"
+            android:textColor="#718589"
+            android:textSize="12sp"
             android:gravity="center"
-            android:layout_marginBottom="24dp"/>
-
-        <!-- Book ISBN -->
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Book ISBN"/>
-
-        <Spinner
-            android:id="@+id/spISBN"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
-
-        <!-- Author -->
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Author"
-            android:layout_marginTop="16dp"/>
-
-        <TextView
-            android:id="@+id/tvAuthor"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Select a book ISBN"
-            android:textSize="16sp"
-            android:padding="12dp"
-            android:background="#FFFFFF"/>
-
-        <!-- Book Title -->
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Book Title"
-            android:layout_marginTop="16dp"/>
-
-        <TextView
-            android:id="@+id/tvTitle"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Select a book ISBN"
-            android:textSize="16sp"
-            android:padding="12dp"
-            android:background="#FFFFFF"/>
-
-        <!-- Date Borrowed -->
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Date Borrowed"
-            android:layout_marginTop="16dp"/>
-
-        <EditText
-            android:id="@+id/etDateBorrowed"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Select borrowing date"
-            android:focusable="false"
-            android:clickable="true"/>
-
-        <!-- Return Date -->
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Date of Return"
-            android:layout_marginTop="16dp"/>
-
-        <EditText
-            android:id="@+id/etReturnDate"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Select return date"
-            android:focusable="false"
-            android:clickable="true"/>
-
-        <!-- Student ID -->
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Student ID Number"
-            android:layout_marginTop="16dp"/>
-
-        <EditText
-            android:id="@+id/etStudentID"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Student ID Number"
-            android:inputType="number"/>
-
-        <!-- Buttons -->
-
-        <Button
-            android:id="@+id/btnLibraryNext"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="NEXT"
-            android:layout_marginTop="24dp"/>
-
-        <Button
-            android:id="@+id/btnLibraryClear"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="CLEAR"/>
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="12dp"/>
 
     </LinearLayout>
 

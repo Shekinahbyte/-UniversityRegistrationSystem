@@ -3,116 +3,193 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F4F7FC">
+    android:background="#F2F8F8"
+    android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="24dp">
+        android:padding="20dp">
 
-        <TextView
+        <!-- Header -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="HOSTEL REGISTRATION"
-            android:textSize="24sp"
-            android:textStyle="bold"
-            android:textColor="#173B68"
+            android:orientation="vertical"
             android:gravity="center"
-            android:layout_marginBottom="8dp"/>
+            android:padding="24dp"
+            android:background="@drawable/bg_teal_header"
+            android:layout_marginBottom="22dp">
 
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="University Accommodation Request"
-            android:textSize="16sp"
-            android:textColor="#666666"
-            android:gravity="center"
-            android:layout_marginBottom="24dp"/>
-
-        <!-- Hostel Location -->
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Hostel Location"/>
-
-        <Spinner
-            android:id="@+id/spHostelLocation"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
-
-        <!-- Room Type -->
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Room Type"
-            android:layout_marginTop="20dp"/>
-
-        <Spinner
-            android:id="@+id/spRoomType"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
-
-        <!-- Sharing Option -->
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Room Sharing Preference"
-            android:layout_marginTop="20dp"/>
-
-        <RadioGroup
-            android:id="@+id/rgSharing"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical">
-
-            <RadioButton
-                android:id="@+id/rbShareable"
+            <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Shareable"/>
+                android:text="HOSTEL ACCOMMODATION"
+                android:textSize="23sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:gravity="center"/>
 
-            <RadioButton
-                android:id="@+id/rbNotShareable"
+            <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Not Shareable"/>
+                android:text="University Accommodation Request"
+                android:textSize="14sp"
+                android:textColor="#D8EEEE"
+                android:gravity="center"
+                android:layout_marginTop="8dp"/>
 
-        </RadioGroup>
+        </LinearLayout>
 
-        <!-- Student ID -->
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Student ID Number"
-            android:layout_marginTop="20dp"/>
-
-        <EditText
-            android:id="@+id/etHostelStudentID"
+        <!-- Form Card -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Enter student ID number"
-            android:inputType="number"/>
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_form_card">
 
-        <!-- Buttons -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Accommodation Details"
+                android:textColor="#07545B"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="20dp"/>
 
-        <Button
-            android:id="@+id/btnHostelNext"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="NEXT"
-            android:layout_marginTop="28dp"/>
+            <!-- Hostel Location -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hostel Location"
+                android:textColor="#253D40"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginBottom="6dp"/>
 
-        <Button
-            android:id="@+id/btnHostelClear"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="CLEAR"/>
+            <Spinner
+                android:id="@+id/spHostelLocation"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input"
+                android:padding="8dp"/>
+
+            <!-- Room Type -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Room Type"
+                android:textColor="#253D40"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="6dp"/>
+
+            <Spinner
+                android:id="@+id/spRoomType"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input"
+                android:padding="8dp"/>
+
+            <!-- Sharing Preference -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Room Sharing Preference"
+                android:textColor="#253D40"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="10dp"/>
+
+
+<RadioGroup
+    android:id="@+id/rgSharing"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@drawable/bg_input">
+
+    <RadioButton
+        android:id="@+id/rbShareable"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Shareable"
+        android:textColor="#253D40"
+        android:buttonTint="#087E83"/>
+
+    <RadioButton
+        android:id="@+id/rbNotShareable"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Not Shareable"
+        android:textColor="#253D40"
+        android:buttonTint="#087E83"/>
+
+</RadioGroup>
+
+    <!-- Student ID -->
+<TextView
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Student ID Number"
+android:textColor="#253D40"
+android:textStyle="bold"
+android:textSize="14sp"
+android:layout_marginTop="22dp"
+android:layout_marginBottom="6dp"/>
+
+<EditText
+android:id="@+id/etHostelStudentID"
+android:layout_width="match_parent"
+android:layout_height="52dp"
+android:hint="Enter your student ID"
+android:inputType="number"
+android:padding="12dp"
+android:textSize="15sp"
+android:textColor="#253D40"
+android:background="@drawable/bg_input"/>
+
+    <!-- Buttons -->
+<Button
+android:id="@+id/btnHostelNext"
+android:layout_width="match_parent"
+android:layout_height="54dp"
+android:text="CONTINUE"
+android:textColor="#FFFFFF"
+android:textStyle="bold"
+android:textSize="15sp"
+android:backgroundTint="#07545B"
+android:layout_marginTop="26dp"/>
+
+<Button
+android:id="@+id/btnHostelClear"
+android:layout_width="match_parent"
+android:layout_height="54dp"
+android:text="CLEAR FORM"
+android:textColor="#07545B"
+android:textStyle="bold"
+android:textSize="14sp"
+android:backgroundTint="#E1F1F1"
+android:layout_marginTop="10dp"/>
 
     </LinearLayout>
 
-</ScrollView>
+    <!-- Footer -->
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="UNIVERSITY STUDENT PORTAL"
+android:textColor="#718589"
+android:textSize="12sp"
+android:gravity="center"
+android:layout_marginTop="20dp"
+android:layout_marginBottom="12dp"/>
+
+    </LinearLayout>
+
+    </ScrollView>
