@@ -13,6 +13,7 @@ import android.content.Intent;
 import androidx.appcompat.app.AppCompatActivity;
 
 import java.util.Calendar;
+import android.widget.Button;
 
 public class LibraryActivity extends AppCompatActivity {
 
@@ -52,6 +53,10 @@ public class LibraryActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_library);
+        Button btnBackDashboard = findViewById(R.id.btnBackDashboard);
+        btnBackDashboard.setOnClickListener(v -> {
+            finish();
+        });
 
         // Connect Java variables to XML components
 
