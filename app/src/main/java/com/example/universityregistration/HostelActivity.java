@@ -10,6 +10,7 @@ import android.widget.Spinner;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
+import android.widget.Button;
 
 public class HostelActivity extends AppCompatActivity {
 
@@ -25,6 +26,11 @@ public class HostelActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_hostel);
+        Button btnBackDashboard = findViewById(R.id.btnBackDashboard);
+        btnBackDashboard.setOnClickListener(v -> {
+            finish();
+
+        });
 
         // Connect XML components
 

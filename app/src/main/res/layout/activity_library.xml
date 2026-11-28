@@ -232,6 +232,16 @@
             android:layout_marginTop="20dp"
             android:layout_marginBottom="12dp"/>
 
+        <Button
+            android:id="@+id/btnBackDashboard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Back to Dashboard"
+            android:textAllCaps="false"
+            android:backgroundTint="#075B56"
+            android:textColor="#FFFFFF"/>
+
     </LinearLayout>
 
 </ScrollView>
